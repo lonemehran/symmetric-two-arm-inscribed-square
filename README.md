@@ -80,9 +80,11 @@ This formalization establishes the inscribed square theorem for the specified cl
 
 ## Author
 
-[Your Name]
+Muhammad Mehran Lone
 
 ## Date
+
+25-12-2026
 
 December 25, 2026
 
